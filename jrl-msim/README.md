@@ -2,7 +2,7 @@
 
 Joint Richardson-Lucy deconvolution for reconstructing multifocal structured illumination microscopy (MSIM) data. Includes test data and a user manual.
 
-**Download:** [jrl-msim.zip](https://github.com/laser-analytics-group/lag-software/releases/latest/download/jrl-msim.zip)
+**Download:** [jrl-msim.zip](https://github.com/laser-analytics-group/lag-software/raw/main/downloads/jrl-msim.zip)
 
 **Authors and credits:** Florian Ströhl, Clemens Kaminski. OTF2D_generator.m by Kevin O'Holleran.
 

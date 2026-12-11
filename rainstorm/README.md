@@ -2,7 +2,7 @@
 
 MATLAB program with a graphical interface for processing and reviewing single-molecule localisation microscopy (STORM/PALM) images. Includes a user guide (user-guide/).
 
-**Download:** [rainstorm.zip](https://github.com/laser-analytics-group/lag-software/releases/latest/download/rainstorm.zip)
+**Download:** [rainstorm.zip](https://github.com/laser-analytics-group/lag-software/raw/main/downloads/rainstorm.zip)
 
 **Authors and credits:** Eric Rees, Miklós Erdélyi, Gabriele Kaminski Schierle, Alex Knight, Clemens Kaminski. Developed with the Biophysics Group at the National Physical Laboratory and the University of Szeged.
 
@@ -10,7 +10,7 @@ MATLAB program with a graphical interface for processing and reviewing single-mo
 
 **Licence:** GNU LGPL v3 or later (see license_and_others/).
 
-This is version 3.0. Newer versions (3.1.x, 4.0 beta) are maintained by our partners at the University of Szeged: https://titan.physx.u-szeged.hu/~adoptim/?page_id=582 . The older version 2.37 is attached to the release as rainstorm-v2.37.zip.
+This is version 3.0. Newer versions (3.1.x, 4.0 beta) are maintained by our partners at the University of Szeged: https://titan.physx.u-szeged.hu/~adoptim/?page_id=582 . The older version 2.37 is in the downloads folder as [rainstorm-v2.37.zip](https://github.com/laser-analytics-group/lag-software/raw/main/downloads/rainstorm-v2.37.zip).
 
 Provided as is, without warranty. Originally published on the Laser Analytics Group website (laser.ceb.cam.ac.uk).
 

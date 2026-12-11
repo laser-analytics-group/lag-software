@@ -2,7 +2,7 @@
 
 Example MATLAB scripts for sensitised-emission FRET imaging (calibration and analysis), with example data and instructions (Readme_for_seFRET.docx).
 
-**Download:** [sefret.zip](https://github.com/laser-analytics-group/lag-software/releases/latest/download/sefret.zip)
+**Download:** [sefret.zip](https://github.com/laser-analytics-group/lag-software/raw/main/downloads/sefret.zip)
 
 **Authors and credits:** Clemens Kaminski, Eric Rees, Gabriele Kaminski Schierle.
 

@@ -2,7 +2,7 @@
 
 Design drawings and data for a stable laminar flat-flame burner for calibrating laser thermometry techniques.
 
-**Download:** [flat-flame-burner.zip](https://github.com/laser-analytics-group/lag-software/releases/latest/download/flat-flame-burner.zip)
+**Download:** [flat-flame-burner.zip](https://github.com/laser-analytics-group/lag-software/raw/main/downloads/flat-flame-burner.zip)
 
 **Authors and credits:** G. Hartung, J. Hult, C.F. Kaminski.
 

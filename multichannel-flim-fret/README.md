@@ -2,7 +2,7 @@
 
 MATLAB code for multi-channel FLIM-FRET phasor analysis of Becker & Hickl SPCM data: recovers bound donor and acceptor fractions and binding constants.
 
-**Download:** [multichannel-flim-fret.zip](https://github.com/laser-analytics-group/lag-software/releases/latest/download/multichannel-flim-fret.zip)
+**Download:** [multichannel-flim-fret.zip](https://github.com/laser-analytics-group/lag-software/raw/main/downloads/multichannel-flim-fret.zip)
 
 **Authors and credits:** WeiYue Chen, Edward Avezov, Steven Schlachter, Fabrice Gielen, Romain Laine, Heather Harding, Florian Hollfelder, David Ron, Clemens Kaminski. B&H file loader by Sean Warren.
 

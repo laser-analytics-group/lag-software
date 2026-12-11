@@ -2,7 +2,7 @@
 
 MATLAB scripts that infer the size and order of fluorescent layers in concentric protein shells, such as bacterial spore coats, by fitting sphere and ellipsoid models to images. Includes test data.
 
-**Download:** [ellipsoid-localisation-microscopy.zip](https://github.com/laser-analytics-group/lag-software/releases/latest/download/ellipsoid-localisation-microscopy.zip)
+**Download:** [ellipsoid-localisation-microscopy.zip](https://github.com/laser-analytics-group/lag-software/raw/main/downloads/ellipsoid-localisation-microscopy.zip)
 
 **Authors and credits:** J. Manetsberger, J.D. Manton, M.J. Erdelyi, H. Lin, H.D. Rees, G. Christie, E.J. Rees.
 

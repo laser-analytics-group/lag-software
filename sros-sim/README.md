@@ -2,7 +2,7 @@
 
 Reconstruction software for super-resolution optical-sectioning structured illumination microscopy. Includes test data (bead stack and OTF).
 
-**Download:** [sros-sim.zip](https://github.com/laser-analytics-group/lag-software/releases/latest/download/sros-sim.zip)
+**Download:** [sros-sim.zip](https://github.com/laser-analytics-group/lag-software/raw/main/downloads/sros-sim.zip)
 
 **Authors and credits:** Chen WY, Young LJ, Lu M, Zaccone A, Ströhl F, Yu N, Kaminski Schierle GS, Kaminski CF. Uses Bio-Formats for MATLAB (bfmatlab, Open Microscopy Environment, GPL). OTF2D_generator.m by Kevin O'Holleran.
 
