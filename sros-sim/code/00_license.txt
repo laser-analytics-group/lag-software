@@ -1,0 +1,47 @@
+Note that the strsplit.m function is part of MATLAB from version 2013a on.
+OTF2D_generator.m was written by Kevin O'Holleran.
+
+SIM reconstructions
+
+Image Processing scripts for Structured Illumination Microscopy (SIM)
+
+Copyright (c) 2014, University of Cambridge
+All rights reserved.
+
+Authors: Florian Stroehl, Clemens Kaminski.
+University of Cambridge, and FAU Erlangen-Nuremberg.
+
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Lesser General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public License
+along with this program (in /license/gpl-3_0.txt and /license/lgpl-3_0.txt). 
+If not, see <http://www.gnu.org/licenses/>.
+
+
+-----------------------------------------------------------------  
+
+Acknowledgements
+
+If this software is helpful, then
+please consider acknowledging or referencing the following paper:
+
+
+
+WeiYue Chen, Laurence J. Young, Meng Lu, Alessio Zaccone, 
+Florian Ströhl, Na Yu, Gabriele S. Kaminski Schierle, Clemens F. Kaminski:
+
+Fluorescence self-quenching from reporter dyes informs on 
+the structural properties of amyloid clusters formed in vitro and in cells
+
+Nano Letters 2016
+
+doi: 10.1021/acs.nanolett.6b03686

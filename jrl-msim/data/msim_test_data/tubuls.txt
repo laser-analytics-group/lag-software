@@ -1,0 +1,6 @@
+tubuls.tif
+
+Microtubules imaged by Andrew York. The raw MSIM data is available at 
+	https://code.google.com/p/msim/
+
+It consists of 224 raw image files (16 fast shifts x 14 slow shifts).

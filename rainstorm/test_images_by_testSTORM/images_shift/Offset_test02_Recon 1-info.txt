@@ -1,0 +1,39 @@
+Information about Reconstructed Image
+
+Raw Image Data: e:\TAMOP\scripts\rainSTORM\temp_2\test_images_by_testSTORM\images\Offset_test02.tif 
+Recon Name: Recon 1 
+Date: 21-May-2015  13.33.24 
+
+Precision Limit= 2*RMS Thompson precision (nm) ROW-axis, 84.080639 
+Precision Limit= 2*RMS Thompson precision (nm) COL-axis, 84.882621 
+Sparse Sampling Limit= 3*RMS Thompson precision (nm) ROW-axis, 126.120958 
+Sparse Sampling Limit= 3*RMS Thompson precision (nm) COL-axis, 127.323931 
+Mean precision estimate (row-direction nm), 15.832169 
+Mean precision estimate (col-direction nm), 15.977028 
+StDv precision estimate (row-direction nm), 38.947991 
+StDv precision estimate (col-direction nm), 39.321987 
+CCD pixel width on sample (nm), 160 
+Super-resolution image pixel width (nm), 32 
+Counts per photon for calibration, 1.474900 
+Number of accepted localisations, 7051 
+Number of rejected candidates, 114 
+
+Filter Data: 
+
+1/1. filter: rainSTORM algo 1-3 
+
+Frame Index: 0 Inf 
+X coordinate: -Inf Inf 
+Y coordinate: -Inf Inf 
+Z coordinate: -Inf Inf 
+I parameter: 0 Inf 
+Sigma X: 0.8   4 
+Sigma Y: 0.8   4 
+Average Brightness: 0 Inf 
+Residue: 0 0.2 
+Residue Row: 0 1 
+Residue Col: 0 1 
+ROI Min: 0 Inf 
+Sum Signal: 0 Inf 
+Std X: 0 Inf 
+Std Y: 0 Inf 
